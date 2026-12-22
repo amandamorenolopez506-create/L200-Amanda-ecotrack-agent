@@ -1,0 +1,19 @@
+# Core Google Agent Development Kit (ADK) and schema validation
+google-adk>=1.0.0
+pydantic>=2.7.0
+
+# Persistent async SQLite session backend for ADK DatabaseSessionService
+aiosqlite>=0.20.0
+sqlalchemy>=2.0.0
+
+# Distributed tracing (OpenTelemetry)
+opentelemetry-api>=1.25.0
+opentelemetry-sdk>=1.25.0
+opentelemetry-exporter-otlp>=1.25.0
+
+# Optional Google Cloud integrations (Secret Manager & Cloud DLP PII scrubbing)
+google-cloud-secret-manager>=2.20.0
+google-cloud-dlp>=3.18.0
+
+# Optional test runner (tests/test_eval_suite.py also runs with built-in unittest)
+pytest>=8.0.0
